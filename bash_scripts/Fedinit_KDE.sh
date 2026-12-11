@@ -16,15 +16,15 @@ echo -e "export VISUAL=/usr/bin/vim\nexport EDITOR=/usr/bin/vim" | tee -a ~/.bas
 sudo cp -r /usr/share/pipewire /etc &&
 echo copied pipewire config to etc directory &&
 # Create custom pipewire configuration file in pipewire.conf.d directory
-sudo tee /etc/pipewire/pipewire.conf.d/pipewire_modifications.conf > /dev/null << EOF
+# sudo tee /etc/pipewire/pipewire.conf.d/pipewire_modifications.conf > /dev/null << EOF
 # Configuration properties for Pipewire
-context.properties = {
-    default.clock.quantum       = 2048
-    default.clock.min-quantum   = 2048
-}
-EOF
+#context.properties = {
+ #   default.clock.quantum       = 2048
+  #  default.clock.min-quantum   = 2048
+#}
+#EOF
 
-echo "Pipewire configuration has been copied and modified successfully." &&
+#echo "Pipewire configuration has been copied and modified successfully." &&
 
 
 # Add flathub repo
